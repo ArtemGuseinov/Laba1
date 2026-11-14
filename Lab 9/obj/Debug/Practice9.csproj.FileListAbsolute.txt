@@ -1,0 +1,6 @@
+C:\Users\Admin\Desktop\ООП\Практическая9\bin\Debug\Practice9.exe
+C:\Users\Admin\Desktop\ООП\Практическая9\bin\Debug\Practice9.pdb
+C:\Users\Admin\Desktop\ООП\Практическая9\obj\Debug\Practice9.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\ООП\Практическая9\obj\Debug\Practice9.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\ООП\Практическая9\obj\Debug\Practice9.exe
+C:\Users\Admin\Desktop\ООП\Практическая9\obj\Debug\Practice9.pdb

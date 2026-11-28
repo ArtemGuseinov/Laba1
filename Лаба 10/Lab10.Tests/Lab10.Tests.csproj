@@ -1,0 +1,40 @@
+﻿<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <Platform Condition="'$(Platform)' == ''">AnyCPU</Platform>
+    <ProjectGuid>{EC262C38-07CC-4C75-9D4B-E27FC58FF9D6}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Lab10.Tests</RootNamespace>
+    <AssemblyName>Lab10.Tests</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <LangVersion>10.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize Condition="'$(Configuration)' == 'Release'">true</Optimize>
+    <IsTestProject>true</IsTestProject><TestProjectType>UnitTest</TestProjectType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <OutputPath>bin\Debug\</OutputPath>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Compile Include="GoodsTests.cs" />
+    <ProjectReference Include="..\Lab10.Library\Lab10.Library.csproj"><Project>{D69B24E4-5799-45DE-81DB-C15AB0372AD9}</Project><Name>Lab10.Library</Name></ProjectReference>
+    <Content Include="..\Dependencies\MSTest\Microsoft.TestPlatform.AdapterUtilities.dll"><Link>Microsoft.TestPlatform.AdapterUtilities.dll</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="..\Dependencies\MSTest\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll"><Link>Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="..\Dependencies\MSTest\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll"><Link>Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Reference Include="Microsoft.VisualStudio.TestPlatform.TestFramework"><HintPath>..\Dependencies\MSTest\Microsoft.VisualStudio.TestPlatform.TestFramework.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions"><HintPath>..\Dependencies\MSTest\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll</HintPath><Private>True</Private></Reference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

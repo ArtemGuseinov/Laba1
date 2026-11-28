@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="1fba36ee-65ae-442e-8ca5-5247d9bf1f02" name="Admin@DESKTOP-9CBB8KO 2026-11-28 10:38:06" runUser="DESKTOP-9CBB8KO\CodexSandboxOffline" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-28T10:38:06.1912645+05:00" queuing="2026-11-28T10:38:06.1912645+05:00" start="2026-11-28T10:38:02.6674477+05:00" finish="2026-11-28T10:38:06.5086003+05:00" />
+  <TestSettings name="default" id="3dbc610f-8579-48e2-b6aa-b588b9ce550a">
+    <Deployment runDeploymentRoot="Admin_DESKTOP-9CBB8KO_2026-11-28_10_38_06" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="e10d5b0c-1898-46d7-acd3-827de7184af6" testId="45aaedf8-1831-31b3-8207-8f9d5d1fcdb5" testName="Constructors_SaveFieldsAndVirtualDescriptionUsesRealType" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0436018" startTime="2026-11-28T10:38:05.6817349+05:00" endTime="2026-11-28T10:38:06.0339164+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e10d5b0c-1898-46d7-acd3-827de7184af6" />
+    <UnitTestResult executionId="03cada01-ae6b-4f89-826c-40ff7ae12f50" testId="d4ca87bb-4c1b-c81c-7a6b-d168b53d06d0" testName="Queries_CountQuantityAndTotalValue_ByNameIgnoringCase" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0018678" startTime="2026-11-28T10:38:06.0837828+05:00" endTime="2026-11-28T10:38:06.0857774+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="03cada01-ae6b-4f89-826c-40ff7ae12f50" />
+    <UnitTestResult executionId="dab160f2-2ba4-4a21-898e-3fb56331afc6" testId="2a7cf4ce-4d28-a1b2-aaee-7afb2895d460" testName="SingleToy_IsBothCheapestAndMostExpensive" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0023373" startTime="2026-11-28T10:38:06.1483788+05:00" endTime="2026-11-28T10:38:06.1503743+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dab160f2-2ba4-4a21-898e-3fb56331afc6" />
+    <UnitTestResult executionId="79077b72-4384-4734-b039-aa4c91c90dfa" testId="5cf135e2-5aab-7231-c3b2-e665367e8141" testName="Init_ReadsValuesAndRepeatsInvalidInput" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0036359" startTime="2026-11-28T10:38:06.1773019+05:00" endTime="2026-11-28T10:38:06.1832857+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="79077b72-4384-4734-b039-aa4c91c90dfa">
+      <Output>
+        <StdOut>Название: Цена (0–1000000): Введите число от 0 до 1000000.&#xD;
+Цена (0–1000000): Количество (0–1000000): Отдел: Срок годности в днях: Жирность (0–100): Имя покупателя:</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="112f92e2-ebeb-4b3e-8703-915eeb199490" testId="f53da63f-2477-aff3-a594-7d40f205335b" testName="RandomInit_InitializesEveryClassThroughInterface" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0075254" startTime="2026-11-28T10:38:06.1683259+05:00" endTime="2026-11-28T10:38:06.1763049+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="112f92e2-ebeb-4b3e-8703-915eeb199490" />
+    <UnitTestResult executionId="6d3dfaf5-fb8b-4cbb-86ea-75213776c77a" testId="03d1932d-4326-f915-8835-d30a3d39665f" testName="Queries_FindDepartmentDairyAndToyExtremes" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0593117" startTime="2026-11-28T10:38:06.0857774+05:00" endTime="2026-11-28T10:38:06.1453873+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6d3dfaf5-fb8b-4cbb-86ea-75213776c77a" />
+    <UnitTestResult executionId="87d868f4-9645-4be1-a80d-1e68f477a865" testId="d8d19f4a-1823-4236-9963-789d1e920a15" testName="CopyConstructors_AndEquality_IncludeDerivedFields" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0105208" startTime="2026-11-28T10:38:06.0718147+05:00" endTime="2026-11-28T10:38:06.0827855+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="87d868f4-9645-4be1-a80d-1e68f477a865" />
+    <UnitTestResult executionId="6c75aab4-8cfa-4f93-a9f4-4d3778170fbd" testId="2dc20325-e6d7-0862-5b8d-bd9292c04d8a" testName="Properties_RejectInvalidValues" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0048240" startTime="2026-11-28T10:38:06.0658312+05:00" endTime="2026-11-28T10:38:06.0718147+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6c75aab4-8cfa-4f93-a9f4-4d3778170fbd" />
+    <UnitTestResult executionId="213105f6-42d6-482d-b389-970e289784e6" testId="36426768-78de-2cd3-3e7d-609c7b0d3402" testName="EmptyQueries_AndMissingToys_ReturnEmptyResults" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0007663" startTime="2026-11-28T10:38:06.1463844+05:00" endTime="2026-11-28T10:38:06.1473823+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="213105f6-42d6-482d-b389-970e289784e6" />
+    <UnitTestResult executionId="19e7b765-8012-47ae-8e43-58ec6d6f65a2" testId="eefde0f0-ea4b-2ba6-4eb3-7cf591ddf285" testName="SortingAndBinarySearch_UseMatchingComparers" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0033691" startTime="2026-11-28T10:38:06.1513713+05:00" endTime="2026-11-28T10:38:06.1543635+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="19e7b765-8012-47ae-8e43-58ec6d6f65a2" />
+    <UnitTestResult executionId="ecd8db84-3bc8-4c79-9741-8a3e7f1fa929" testId="0af64b97-48e3-4575-084b-dbe98f5d00a6" testName="CloneAndShallowCopy_DifferInDepartmentReference" computerName="DESKTOP-9CBB8KO" duration="00:00:00.0022970" startTime="2026-11-28T10:38:06.1553608+05:00" endTime="2026-11-28T10:38:06.1583520+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ecd8db84-3bc8-4c79-9741-8a3e7f1fa929" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="CloneAndShallowCopy_DifferInDepartmentReference" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="0af64b97-48e3-4575-084b-dbe98f5d00a6">
+      <Execution id="ecd8db84-3bc8-4c79-9741-8a3e7f1fa929" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="CloneAndShallowCopy_DifferInDepartmentReference" />
+    </UnitTest>
+    <UnitTest name="EmptyQueries_AndMissingToys_ReturnEmptyResults" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="36426768-78de-2cd3-3e7d-609c7b0d3402">
+      <Execution id="213105f6-42d6-482d-b389-970e289784e6" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="EmptyQueries_AndMissingToys_ReturnEmptyResults" />
+    </UnitTest>
+    <UnitTest name="SingleToy_IsBothCheapestAndMostExpensive" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="2a7cf4ce-4d28-a1b2-aaee-7afb2895d460">
+      <Execution id="dab160f2-2ba4-4a21-898e-3fb56331afc6" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="SingleToy_IsBothCheapestAndMostExpensive" />
+    </UnitTest>
+    <UnitTest name="Constructors_SaveFieldsAndVirtualDescriptionUsesRealType" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="45aaedf8-1831-31b3-8207-8f9d5d1fcdb5">
+      <Execution id="e10d5b0c-1898-46d7-acd3-827de7184af6" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="Constructors_SaveFieldsAndVirtualDescriptionUsesRealType" />
+    </UnitTest>
+    <UnitTest name="Init_ReadsValuesAndRepeatsInvalidInput" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="5cf135e2-5aab-7231-c3b2-e665367e8141">
+      <Execution id="79077b72-4384-4734-b039-aa4c91c90dfa" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="Init_ReadsValuesAndRepeatsInvalidInput" />
+    </UnitTest>
+    <UnitTest name="Queries_CountQuantityAndTotalValue_ByNameIgnoringCase" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="d4ca87bb-4c1b-c81c-7a6b-d168b53d06d0">
+      <Execution id="03cada01-ae6b-4f89-826c-40ff7ae12f50" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="Queries_CountQuantityAndTotalValue_ByNameIgnoringCase" />
+    </UnitTest>
+    <UnitTest name="Queries_FindDepartmentDairyAndToyExtremes" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="03d1932d-4326-f915-8835-d30a3d39665f">
+      <Execution id="6d3dfaf5-fb8b-4cbb-86ea-75213776c77a" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="Queries_FindDepartmentDairyAndToyExtremes" />
+    </UnitTest>
+    <UnitTest name="RandomInit_InitializesEveryClassThroughInterface" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="f53da63f-2477-aff3-a594-7d40f205335b">
+      <Execution id="112f92e2-ebeb-4b3e-8703-915eeb199490" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="RandomInit_InitializesEveryClassThroughInterface" />
+    </UnitTest>
+    <UnitTest name="Properties_RejectInvalidValues" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="2dc20325-e6d7-0862-5b8d-bd9292c04d8a">
+      <Execution id="6c75aab4-8cfa-4f93-a9f4-4d3778170fbd" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="Properties_RejectInvalidValues" />
+    </UnitTest>
+    <UnitTest name="SortingAndBinarySearch_UseMatchingComparers" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="eefde0f0-ea4b-2ba6-4eb3-7cf591ddf285">
+      <Execution id="19e7b765-8012-47ae-8e43-58ec6d6f65a2" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="SortingAndBinarySearch_UseMatchingComparers" />
+    </UnitTest>
+    <UnitTest name="CopyConstructors_AndEquality_IncludeDerivedFields" storage="c:\users\admin\desktop\ооп\практическая 10 вариант 7\lab10.tests\bin\debug\lab10.tests.dll" id="d8d19f4a-1823-4236-9963-789d1e920a15">
+      <Execution id="87d868f4-9645-4be1-a80d-1e68f477a865" />
+      <TestMethod codeBase="C:\Users\Admin\Desktop\ООП\Практическая 10 вариант 7\Lab10.Tests\bin\Debug\Lab10.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="Lab10.Tests.GoodsTests" name="CopyConstructors_AndEquality_IncludeDerivedFields" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="45aaedf8-1831-31b3-8207-8f9d5d1fcdb5" executionId="e10d5b0c-1898-46d7-acd3-827de7184af6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d4ca87bb-4c1b-c81c-7a6b-d168b53d06d0" executionId="03cada01-ae6b-4f89-826c-40ff7ae12f50" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2a7cf4ce-4d28-a1b2-aaee-7afb2895d460" executionId="dab160f2-2ba4-4a21-898e-3fb56331afc6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5cf135e2-5aab-7231-c3b2-e665367e8141" executionId="79077b72-4384-4734-b039-aa4c91c90dfa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f53da63f-2477-aff3-a594-7d40f205335b" executionId="112f92e2-ebeb-4b3e-8703-915eeb199490" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="03d1932d-4326-f915-8835-d30a3d39665f" executionId="6d3dfaf5-fb8b-4cbb-86ea-75213776c77a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d8d19f4a-1823-4236-9963-789d1e920a15" executionId="87d868f4-9645-4be1-a80d-1e68f477a865" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2dc20325-e6d7-0862-5b8d-bd9292c04d8a" executionId="6c75aab4-8cfa-4f93-a9f4-4d3778170fbd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="36426768-78de-2cd3-3e7d-609c7b0d3402" executionId="213105f6-42d6-482d-b389-970e289784e6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eefde0f0-ea4b-2ba6-4eb3-7cf591ddf285" executionId="19e7b765-8012-47ae-8e43-58ec6d6f65a2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0af64b97-48e3-4575-084b-dbe98f5d00a6" executionId="ecd8db84-3bc8-4c79-9741-8a3e7f1fa929" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="11" executed="11" passed="11" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <CollectorDataEntries>
+      <Collector agentName="DESKTOP-9CBB8KO" uri="datacollector://microsoft/CodeCoverage/2.0" collectorDisplayName="Code Coverage">
+        <UriAttachments>
+          <UriAttachment>
+            <A href="DESKTOP-9CBB8KO\Admin_DESKTOP-9CBB8KO_2026-11-28.10_38_06.cobertura.xml"></A>
+          </UriAttachment>
+        </UriAttachments>
+      </Collector>
+    </CollectorDataEntries>
+  </ResultSummary>
+</TestRun>
